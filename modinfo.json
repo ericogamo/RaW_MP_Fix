@@ -1,0 +1,9 @@
+{
+  "name": "Republic at War - MP Skirmish Stability Fix",
+  "summary": "Behebt Multiplayer-Desyncs (OOS), Abstuerze und Skirmish-Bugs in Republic at War v1.5.5 ohne Originaldateien zu ueberschreiben.",
+  "version": "1.0.0",
+  "languages": [
+    { "code": "de" },
+    { "code": "en" }
+  ]
+}
